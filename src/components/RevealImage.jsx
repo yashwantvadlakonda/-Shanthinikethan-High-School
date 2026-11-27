@@ -24,7 +24,7 @@ export default function RevealImage({
         className={`w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04] ${imgClassName}`}
       />
       {badge && (
-        <span className="absolute top-3 left-3 z-10 px-2.5 py-1 text-[10px] font-sans font-medium uppercase tracking-wider bg-[#102B50]/80 backdrop-blur-sm text-[#FAFAF7] rounded-sm border border-[#FAFAF7]/15">
+        <span className="absolute top-3 left-3 z-10 max-w-[calc(100%-1.5rem)] truncate px-2.5 py-1 text-[10px] font-sans font-medium uppercase tracking-wider bg-[#102B50]/80 backdrop-blur-sm text-[#FAFAF7] rounded-sm border border-[#FAFAF7]/15">
           {badge}
         </span>
       )}

@@ -68,10 +68,10 @@ export default function ContactPage() {
                   </div>
                 </div>
 
-                <div className="pt-4 flex flex-wrap gap-3">
+                <div className="pt-4 flex flex-col sm:flex-row flex-wrap gap-3">
                   <a
                     href={SCHOOL_INFO.phoneHref}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#102B50] text-[#FAFAF7] text-xs font-semibold hover:bg-[#1D4E89] transition-colors"
+                    className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-full bg-[#102B50] text-[#FAFAF7] text-xs font-semibold hover:bg-[#1D4E89] transition-colors"
                   >
                     <Phone className="w-3.5 h-3.5 text-[#E7B64A]" />
                     <span>{pick(TRANSLATIONS.contact.callNow)}</span>
@@ -80,7 +80,7 @@ export default function ContactPage() {
                     href={SCHOOL_INFO.mapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-[#102B50]/20 text-[#102B50] text-xs font-semibold hover:border-[#102B50] transition-colors"
+                    className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-full border border-[#102B50]/20 text-[#102B50] text-xs font-semibold hover:border-[#102B50] transition-colors"
                   >
                     <span>{pick(TRANSLATIONS.contact.openMaps)}</span>
                     <ExternalLink className="w-3.5 h-3.5" />

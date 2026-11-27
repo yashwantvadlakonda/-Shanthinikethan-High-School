@@ -66,10 +66,10 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 26 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.75, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-              className="font-editorial text-[2.6rem] sm:text-6xl lg:text-[4.65rem] font-semibold text-[#FFFFFF] leading-[1.04] tracking-tight"
+              className="font-editorial text-[2.15rem] sm:text-5xl md:text-6xl lg:text-[4.65rem] font-semibold text-[#FFFFFF] leading-[1.16] sm:leading-[1.06] tracking-tight"
             >
               <span className="block">{pick(TRANSLATIONS.hero.headingLine1)}</span>
-              <span className="block text-[#E7B64A] italic font-normal mt-1">
+              <span className="block text-[#E7B64A] italic font-normal mt-1.5 sm:mt-1">
                 {pick(TRANSLATIONS.hero.headingLine2)}
               </span>
             </motion.h1>
@@ -78,7 +78,7 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.35 }}
-              className="mt-6 text-base sm:text-lg text-[#FAFAF7]/88 max-w-2xl leading-relaxed"
+              className="mt-5 sm:mt-6 text-[15px] sm:text-lg text-[#FAFAF7]/88 max-w-2xl leading-relaxed"
             >
               {pick(TRANSLATIONS.hero.intro)}
             </motion.p>
@@ -87,12 +87,12 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.48 }}
-              className="mt-9 flex flex-wrap items-center gap-4"
+              className="mt-8 sm:mt-9 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3.5 sm:gap-4"
             >
               <button
                 type="button"
                 onClick={scrollToWelcome}
-                className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-[#E7B64A] text-[#102B50] font-semibold text-sm tracking-wide hover:bg-[#f2c662] transition-all shadow-[0_10px_28px_rgba(0,0,0,0.22)] cursor-pointer"
+                className="inline-flex items-center justify-center gap-2.5 min-h-[48px] px-7 py-3.5 rounded-full bg-[#E7B64A] text-[#102B50] font-semibold text-sm tracking-wide hover:bg-[#f2c662] transition-all shadow-[0_10px_28px_rgba(0,0,0,0.22)] cursor-pointer"
               >
                 <span>{pick(TRANSLATIONS.hero.exploreBtn)}</span>
                 <ArrowRight className="w-4 h-4" />
@@ -100,7 +100,7 @@ export default function HeroSection() {
 
               <Link
                 to="/admissions"
-                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-[#FAFAF7]/40 bg-[#102B50]/45 backdrop-blur-sm text-[#FFFFFF] font-medium text-sm hover:border-[#E7B64A] hover:text-[#E7B64A] transition-colors"
+                className="inline-flex items-center justify-center gap-2 min-h-[48px] px-7 py-3.5 rounded-full border border-[#FAFAF7]/40 bg-[#102B50]/45 backdrop-blur-sm text-[#FFFFFF] font-medium text-sm hover:border-[#E7B64A] hover:text-[#E7B64A] transition-colors"
               >
                 <span>{pick(TRANSLATIONS.hero.admissionBtn)}</span>
                 <ArrowUpRight className="w-4 h-4" />
@@ -109,7 +109,7 @@ export default function HeroSection() {
           </div>
 
           {/* Scroll indicator + Placeholder notice */}
-          <div className="lg:col-span-3 flex lg:flex-col items-center lg:items-end justify-between gap-4 pt-2">
+          <div className="lg:col-span-3 flex flex-col-reverse sm:flex-row lg:flex-col items-start sm:items-center lg:items-end justify-between gap-4 pt-2">
             <button
               type="button"
               onClick={scrollToWelcome}

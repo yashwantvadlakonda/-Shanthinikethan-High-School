@@ -50,7 +50,7 @@ export default function LightboxModal({ items, currentIndex, onClose, onNavigate
               type="button"
               onClick={onClose}
               aria-label="Close lightbox"
-              className="inline-flex items-center justify-center w-10 h-10 rounded-full border border-[#FAFAF7]/25 text-[#FAFAF7] hover:border-[#E7B64A] hover:text-[#E7B64A] transition-colors cursor-pointer"
+              className="inline-flex items-center justify-center w-11 h-11 rounded-full border border-[#FAFAF7]/25 text-[#FAFAF7] hover:border-[#E7B64A] hover:text-[#E7B64A] transition-colors cursor-pointer"
             >
               <X className="w-5 h-5" />
             </button>
@@ -110,14 +110,14 @@ export default function LightboxModal({ items, currentIndex, onClose, onNavigate
               <button
                 type="button"
                 onClick={() => onNavigate((currentIndex - 1 + items.length) % items.length)}
-                className="px-4 py-2 rounded-full border border-[#FAFAF7]/25 text-xs"
+                className="min-h-[44px] px-5 py-2 rounded-full border border-[#FAFAF7]/25 text-xs font-medium"
               >
                 Prev
               </button>
               <button
                 type="button"
                 onClick={() => onNavigate((currentIndex + 1) % items.length)}
-                className="px-4 py-2 rounded-full border border-[#FAFAF7]/25 text-xs"
+                className="min-h-[44px] px-5 py-2 rounded-full border border-[#FAFAF7]/25 text-xs font-medium"
               >
                 Next
               </button>

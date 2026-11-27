@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 
 export default function SubpageHero({ eyebrow, title, subtitle, image, imageAlt }) {
   return (
-    <section className="relative min-h-[54vh] sm:min-h-[60vh] flex items-end bg-[#102B50] text-[#FAFAF7] overflow-hidden pt-28 pb-14 sm:pb-18">
+    <section className="relative min-h-[48vh] sm:min-h-[58vh] flex items-end bg-[#102B50] text-[#FAFAF7] overflow-hidden pt-28 pb-12 sm:pb-16">
       <motion.div
         initial={{ scale: 1.07, opacity: 0.7 }}
         animate={{ scale: 1, opacity: 1 }}
@@ -30,7 +30,7 @@ export default function SubpageHero({ eyebrow, title, subtitle, image, imageAlt 
               {eyebrow}
             </span>
           </div>
-          <h1 className="font-editorial text-4xl sm:text-5xl lg:text-6xl font-semibold text-[#FFFFFF] leading-[1.08] tracking-tight">
+          <h1 className="font-editorial text-[2rem] sm:text-5xl lg:text-6xl font-semibold text-[#FFFFFF] leading-[1.16] sm:leading-[1.08] tracking-tight">
             {title}
           </h1>
           {subtitle && (

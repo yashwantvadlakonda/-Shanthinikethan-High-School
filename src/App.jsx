@@ -60,7 +60,7 @@ function AppShell() {
   }, [location.pathname])
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FAFAF7] text-[#102B50]">
+    <div className="min-h-screen flex flex-col bg-[#FAFAF7] text-[#102B50] overflow-x-clip">
       <Preloader />
       <Navbar />
       <main className="flex-1">

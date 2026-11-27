@@ -37,7 +37,7 @@ export default function AnnouncementsSection() {
                 key={cat.id}
                 type="button"
                 onClick={() => setFilter(cat.id)}
-                className={`px-4 py-2 rounded-full text-xs font-medium transition-colors cursor-pointer ${
+                className={`min-h-[44px] px-4 py-2 rounded-full text-xs font-medium transition-colors cursor-pointer ${
                   filter === cat.id
                     ? 'bg-[#102B50] text-[#FAFAF7]'
                     : 'bg-[#FFFFFF] text-[#102B50]/75 border border-[#102B50]/12 hover:border-[#102B50]/35'

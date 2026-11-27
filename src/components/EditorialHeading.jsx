@@ -33,7 +33,7 @@ export default function EditorialHeading({
       )}
 
       <h2
-        className={`font-editorial text-3xl sm:text-4xl lg:text-[2.85rem] font-semibold leading-[1.14] tracking-tight ${
+        className={`font-editorial text-[1.75rem] sm:text-4xl lg:text-[2.85rem] font-semibold leading-[1.2] sm:leading-[1.14] tracking-tight ${
           dark ? 'text-[#FFFFFF]' : 'text-[#102B50]'
         }`}
       >

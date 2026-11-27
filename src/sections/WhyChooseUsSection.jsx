@@ -76,7 +76,7 @@ export default function WhyChooseUsSection() {
                   onMouseEnter={() => setActiveIndex(idx)}
                   onFocus={() => setActiveIndex(idx)}
                   onClick={() => setActiveIndex(idx)}
-                  className={`w-full text-left py-6 sm:py-7 px-3 sm:px-5 transition-colors duration-300 cursor-pointer flex items-start gap-5 sm:gap-7 ${
+                  className={`w-full min-h-[48px] text-left py-5 sm:py-7 px-2.5 sm:px-5 transition-colors duration-300 cursor-pointer flex items-start gap-3.5 sm:gap-7 ${
                     isActive ? 'bg-[#FAFAF7]' : 'bg-transparent hover:bg-[#FAFAF7]/60'
                   }`}
                 >

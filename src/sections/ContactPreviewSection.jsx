@@ -77,10 +77,10 @@ export default function ContactPreviewSection() {
               </div>
             </div>
 
-            <div className="flex flex-wrap items-center gap-3 pt-2">
+            <div className="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 pt-2">
               <a
                 href={SCHOOL_INFO.phoneHref}
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#102B50] text-[#FAFAF7] text-sm font-semibold hover:bg-[#1D4E89] transition-colors"
+                className="inline-flex items-center justify-center gap-2 min-h-[44px] px-6 py-3 rounded-full bg-[#102B50] text-[#FAFAF7] text-sm font-semibold hover:bg-[#1D4E89] transition-colors"
               >
                 <Phone className="w-4 h-4 text-[#E7B64A]" />
                 <span>{pick(TRANSLATIONS.contact.callNow)}</span>
@@ -90,7 +90,7 @@ export default function ContactPreviewSection() {
                 href={SCHOOL_INFO.mapsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-[#102B50]/20 text-[#102B50] text-sm font-medium hover:border-[#102B50] transition-colors"
+                className="inline-flex items-center justify-center gap-2 min-h-[44px] px-6 py-3 rounded-full border border-[#102B50]/20 text-[#102B50] text-sm font-medium hover:border-[#102B50] transition-colors"
               >
                 <span>{pick(TRANSLATIONS.contact.openMaps)}</span>
                 <ExternalLink className="w-3.5 h-3.5" />
@@ -113,7 +113,7 @@ export default function ContactPreviewSection() {
                     type="button"
                     onClick={() => notifySocial(name)}
                     aria-label={`${name} placeholder`}
-                    className="w-10 h-10 rounded-full border border-[#102B50]/15 bg-[#FFFFFF] text-[#102B50] flex items-center justify-center hover:border-[#E7B64A] hover:text-[#1D4E89] transition-colors cursor-pointer"
+                    className="w-11 h-11 rounded-full border border-[#102B50]/15 bg-[#FFFFFF] text-[#102B50] flex items-center justify-center hover:border-[#E7B64A] hover:text-[#1D4E89] transition-colors cursor-pointer"
                   >
                     <Icon className="w-4 h-4" />
                   </button>

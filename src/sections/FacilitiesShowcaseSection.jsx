@@ -25,7 +25,7 @@ export default function FacilitiesShowcaseSection() {
             subtitle={pick(TRANSLATIONS.facilities.subnote)}
           />
 
-          <div className="flex items-center gap-3 shrink-0">
+          <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 shrink-0">
             <button
               type="button"
               onClick={() => swiperRef.current?.slidePrev()}
@@ -44,7 +44,7 @@ export default function FacilitiesShowcaseSection() {
             </button>
             <Link
               to="/facilities"
-              className="ml-2 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#102B50] text-[#FAFAF7] text-xs font-semibold tracking-wide hover:bg-[#1D4E89] transition-colors"
+              className="sm:ml-1 inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-full bg-[#102B50] text-[#FAFAF7] text-xs font-semibold tracking-wide hover:bg-[#1D4E89] transition-colors"
             >
               <span>{pick(TRANSLATIONS.facilities.viewAll)}</span>
             </Link>
@@ -59,12 +59,12 @@ export default function FacilitiesShowcaseSection() {
           modules={[Navigation, Pagination, Keyboard]}
           keyboard={{ enabled: true }}
           pagination={{ clickable: true }}
-          spaceBetween={24}
-          slidesPerView={1.12}
+          spaceBetween={16}
+          slidesPerView={1.08}
           breakpoints={{
-            640: { slidesPerView: 1.6 },
-            1024: { slidesPerView: 2.4 },
-            1280: { slidesPerView: 2.7 },
+            640: { slidesPerView: 1.6, spaceBetween: 24 },
+            1024: { slidesPerView: 2.4, spaceBetween: 24 },
+            1280: { slidesPerView: 2.7, spaceBetween: 24 },
           }}
           className="!pb-14"
         >

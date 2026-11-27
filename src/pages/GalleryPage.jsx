@@ -59,7 +59,7 @@ export default function GalleryPage() {
                 768: { slidesPerView: 2 },
                 1280: { slidesPerView: 2.3 },
               }}
-              className="!pb-12"
+              className="!pb-12 [--swiper-navigation-color:#E7B64A] [--swiper-navigation-size:22px]"
             >
               {GALLERY_DATA.map((item) => (
                 <SwiperSlide key={item.id}>
@@ -102,7 +102,7 @@ export default function GalleryPage() {
                   key={cat.id}
                   type="button"
                   onClick={() => setActiveCategory(cat.id)}
-                  className={`px-4 py-2 rounded-full text-xs font-medium transition-colors cursor-pointer ${
+                  className={`min-h-[44px] px-4 py-2 rounded-full text-xs font-medium transition-colors cursor-pointer ${
                     activeCategory === cat.id
                       ? 'bg-[#102B50] text-[#FAFAF7]'
                       : 'bg-[#FFFFFF] text-[#102B50]/75 border border-[#102B50]/12 hover:border-[#102B50]/35'
@@ -129,7 +129,7 @@ export default function GalleryPage() {
                       item.span === 'tall' ? 'aspect-[4/5]' : 'aspect-[4/3]'
                     }`}
                   />
-                  <div className="absolute inset-0 bg-[#102B50]/0 group-hover:bg-[#102B50]/65 transition-colors duration-300 flex flex-col justify-between p-5 opacity-0 group-hover:opacity-100">
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#102B50]/85 via-[#102B50]/15 to-transparent sm:bg-none sm:bg-[#102B50]/0 sm:group-hover:bg-[#102B50]/65 transition-colors duration-300 flex flex-col justify-between p-4 sm:p-5 opacity-100 sm:opacity-0 sm:group-hover:opacity-100">
                     <div className="flex justify-end">
                       <span className="w-9 h-9 rounded-full bg-[#E7B64A] text-[#102B50] flex items-center justify-center">
                         <Maximize2 className="w-4 h-4" />

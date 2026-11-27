@@ -108,7 +108,7 @@ export default function ContactForm() {
             value={form.name}
             onChange={handleChange('name')}
             placeholder={lang === 'te' ? 'మీ పూర్తి పేరు' : 'Your full name'}
-            className={`w-full px-4 py-3 rounded-lg bg-[#FAFAF7] border text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30 ${
+            className={`w-full min-h-[44px] px-4 py-3 rounded-lg bg-[#FAFAF7] border text-base sm:text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30 ${
               errors.name ? 'border-red-600' : 'border-[#102B50]/15'
             }`}
           />
@@ -129,7 +129,7 @@ export default function ContactForm() {
             value={form.phone}
             onChange={handleChange('phone')}
             placeholder="e.g., 98765 43210"
-            className={`w-full px-4 py-3 rounded-lg bg-[#FAFAF7] border text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30 ${
+            className={`w-full min-h-[44px] px-4 py-3 rounded-lg bg-[#FAFAF7] border text-base sm:text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30 ${
               errors.phone ? 'border-red-600' : 'border-[#102B50]/15'
             }`}
           />
@@ -151,7 +151,7 @@ export default function ContactForm() {
           value={form.subject}
           onChange={handleChange('subject')}
           placeholder={lang === 'te' ? 'ఉదా. పాఠశాల సందర్శన లేదా సాధారణ సమాచారం' : 'e.g., Campus visit or general enquiry'}
-          className="w-full px-4 py-3 rounded-lg bg-[#FAFAF7] border border-[#102B50]/15 text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30"
+          className="w-full min-h-[44px] px-4 py-3 rounded-lg bg-[#FAFAF7] border border-[#102B50]/15 text-base sm:text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30"
         />
       </div>
 
@@ -164,7 +164,7 @@ export default function ContactForm() {
           value={form.message}
           onChange={handleChange('message')}
           placeholder={lang === 'te' ? 'మీ సందేశాన్ని ఇక్కడ రాయండి...' : 'Write your message here...'}
-          className={`w-full px-4 py-3 rounded-lg bg-[#FAFAF7] border text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30 ${
+          className={`w-full px-4 py-3 rounded-lg bg-[#FAFAF7] border text-base sm:text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30 ${
             errors.message ? 'border-red-600' : 'border-[#102B50]/15'
           }`}
         />
@@ -178,7 +178,7 @@ export default function ContactForm() {
 
       <button
         type="submit"
-        className="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-[#102B50] text-[#FAFAF7] text-sm font-semibold hover:bg-[#1D4E89] transition-colors shadow-sm cursor-pointer"
+        className="w-full sm:w-auto inline-flex items-center justify-center min-h-[48px] px-7 py-3.5 rounded-full bg-[#102B50] text-[#FAFAF7] text-sm font-semibold hover:bg-[#1D4E89] transition-colors shadow-sm cursor-pointer"
       >
         {pick(TRANSLATIONS.forms.submitContact)}
       </button>

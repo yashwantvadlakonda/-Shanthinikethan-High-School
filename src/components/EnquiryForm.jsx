@@ -152,7 +152,7 @@ export default function EnquiryForm() {
             value={form.parentName}
             onChange={handleChange('parentName')}
             placeholder={lang === 'te' ? 'ఉదా. రమేష్ కుమార్' : 'e.g., Ramesh Kumar'}
-            className={`w-full px-4 py-3 rounded-lg bg-[#FAFAF7] border text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30 ${
+            className={`w-full min-h-[44px] px-4 py-3 rounded-lg bg-[#FAFAF7] border text-base sm:text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30 ${
               errors.parentName ? 'border-red-600' : 'border-[#102B50]/15'
             }`}
           />
@@ -173,7 +173,7 @@ export default function EnquiryForm() {
             value={form.studentName}
             onChange={handleChange('studentName')}
             placeholder={lang === 'te' ? 'ఉదా. అనన్య' : 'e.g., Ananya'}
-            className={`w-full px-4 py-3 rounded-lg bg-[#FAFAF7] border text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30 ${
+            className={`w-full min-h-[44px] px-4 py-3 rounded-lg bg-[#FAFAF7] border text-base sm:text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30 ${
               errors.studentName ? 'border-red-600' : 'border-[#102B50]/15'
             }`}
           />
@@ -192,7 +192,7 @@ export default function EnquiryForm() {
           <select
             value={form.grade}
             onChange={handleChange('grade')}
-            className={`w-full px-4 py-3 rounded-lg bg-[#FAFAF7] border text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30 ${
+            className={`w-full min-h-[44px] px-4 py-3 rounded-lg bg-[#FAFAF7] border text-base sm:text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30 ${
               errors.grade ? 'border-red-600' : 'border-[#102B50]/15'
             }`}
           >
@@ -223,7 +223,7 @@ export default function EnquiryForm() {
             value={form.phone}
             onChange={handleChange('phone')}
             placeholder="e.g., 98765 43210"
-            className={`w-full px-4 py-3 rounded-lg bg-[#FAFAF7] border text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30 ${
+            className={`w-full min-h-[44px] px-4 py-3 rounded-lg bg-[#FAFAF7] border text-base sm:text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30 ${
               errors.phone ? 'border-red-600' : 'border-[#102B50]/15'
             }`}
           />
@@ -244,7 +244,7 @@ export default function EnquiryForm() {
             value={form.email}
             onChange={handleChange('email')}
             placeholder="name@example.com"
-            className={`w-full px-4 py-3 rounded-lg bg-[#FAFAF7] border text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30 ${
+            className={`w-full min-h-[44px] px-4 py-3 rounded-lg bg-[#FAFAF7] border text-base sm:text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30 ${
               errors.email ? 'border-red-600' : 'border-[#102B50]/15'
             }`}
           />
@@ -265,7 +265,7 @@ export default function EnquiryForm() {
             value={form.village}
             onChange={handleChange('village')}
             placeholder={lang === 'te' ? 'ఉదా. మాల్, తెలంగాణ' : 'e.g., Mall, Telangana'}
-            className="w-full px-4 py-3 rounded-lg bg-[#FAFAF7] border border-[#102B50]/15 text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30"
+            className="w-full min-h-[44px] px-4 py-3 rounded-lg bg-[#FAFAF7] border border-[#102B50]/15 text-base sm:text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30"
           />
         </div>
       </div>
@@ -283,14 +283,14 @@ export default function EnquiryForm() {
               ? 'రవాణా, పాఠశాల వేళలు లేదా ఇతర ప్రశ్నలు...'
               : 'Questions about timings, documents, or campus visit...'
           }
-          className="w-full px-4 py-3 rounded-lg bg-[#FAFAF7] border border-[#102B50]/15 text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30"
+          className="w-full px-4 py-3 rounded-lg bg-[#FAFAF7] border border-[#102B50]/15 text-base sm:text-sm text-[#102B50] focus:outline-none focus:ring-2 focus:ring-[#1D4E89]/30"
         />
       </div>
 
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
         <button
           type="submit"
-          className="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-[#102B50] text-[#FAFAF7] text-sm font-semibold hover:bg-[#1D4E89] transition-colors shadow-sm cursor-pointer"
+          className="w-full sm:w-auto inline-flex items-center justify-center min-h-[48px] px-7 py-3.5 rounded-full bg-[#102B50] text-[#FAFAF7] text-sm font-semibold hover:bg-[#1D4E89] transition-colors shadow-sm cursor-pointer"
         >
           {pick(TRANSLATIONS.forms.submitEnquiry)}
         </button>

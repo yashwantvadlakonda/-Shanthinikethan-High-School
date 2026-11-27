@@ -43,10 +43,10 @@ export default function AdmissionsCtaSection() {
             {pick(TRANSLATIONS.cta.body)}
           </p>
 
-          <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
+          <div className="mt-10 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center justify-center gap-3.5 sm:gap-4">
             <Link
               to="/admissions"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#E7B64A] text-[#102B50] font-semibold text-sm hover:bg-[#f2c662] transition-colors shadow-lg"
+              className="inline-flex items-center justify-center gap-2 min-h-[48px] px-8 py-3.5 rounded-full bg-[#E7B64A] text-[#102B50] font-semibold text-sm hover:bg-[#f2c662] transition-colors shadow-lg"
             >
               <span>{pick(TRANSLATIONS.cta.primaryBtn)}</span>
               <ArrowUpRight className="w-4 h-4" />
@@ -54,7 +54,7 @@ export default function AdmissionsCtaSection() {
 
             <a
               href={SCHOOL_INFO.phoneHref}
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full border border-[#FAFAF7]/35 text-[#FFFFFF] font-medium text-sm hover:border-[#E7B64A] hover:text-[#E7B64A] transition-colors"
+              className="inline-flex items-center justify-center gap-2 min-h-[48px] px-8 py-3.5 rounded-full border border-[#FAFAF7]/35 text-[#FFFFFF] font-medium text-sm hover:border-[#E7B64A] hover:text-[#E7B64A] transition-colors"
             >
               <Phone className="w-4 h-4 text-[#E7B64A]" />
               <span>{pick(TRANSLATIONS.cta.secondaryBtn)}</span>

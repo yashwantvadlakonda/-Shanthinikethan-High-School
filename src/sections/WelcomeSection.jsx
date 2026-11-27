@@ -44,13 +44,13 @@ export default function WelcomeSection() {
             </div>
 
             {/* Verified structural count-up strip */}
-            <div className="pt-5 pb-2 border-y border-[#102B50]/12 grid grid-cols-3 gap-4">
+            <div className="pt-5 pb-3 border-y border-[#102B50]/12 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5">
               {verifiedFrameworkMetrics.map((m, i) => (
-                <div key={i}>
+                <div key={i} className="flex sm:block items-baseline justify-between gap-3">
                   <div className="font-editorial text-3xl sm:text-4xl font-semibold text-[#102B50]">
                     <CountUp end={m.value} duration={1.6} enableScrollSpy scrollSpyOnce />
                   </div>
-                  <p className="mt-1 text-xs text-[#102B50]/68 leading-snug">
+                  <p className="mt-0 sm:mt-1 text-xs text-[#102B50]/68 leading-snug">
                     {pick(m.label)}
                   </p>
                 </div>
@@ -60,7 +60,7 @@ export default function WelcomeSection() {
             <div className="pt-2">
               <Link
                 to="/about"
-                className="group inline-flex items-center gap-2.5 text-sm font-semibold text-[#1D4E89] hover:text-[#102B50] transition-colors"
+                className="group inline-flex items-center gap-2.5 min-h-[44px] text-sm font-semibold text-[#1D4E89] hover:text-[#102B50] transition-colors"
               >
                 <span className="border-b border-[#E7B64A] pb-0.5">
                   {pick(TRANSLATIONS.welcome.learnMore)}

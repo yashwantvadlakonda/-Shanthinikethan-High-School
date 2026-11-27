@@ -13,15 +13,25 @@
 }
 
 @layer base {
-  html {
+  html,
+  body {
+    overflow-x: clip;
+    max-width: 100%;
     scroll-behavior: auto;
     background-color: #FAFAF7;
     color: #102B50;
     font-family: var(--font-sans);
   }
 
+  img,
+  video,
+  iframe {
+    max-width: 100%;
+  }
+
   html[data-lang="te"] body {
     font-family: var(--font-telugu);
+    line-height: 1.75;
   }
 
   h1, h2, h3, h4, .font-editorial {
@@ -31,8 +41,10 @@
   html[data-lang="te"] h1,
   html[data-lang="te"] h2,
   html[data-lang="te"] h3,
+  html[data-lang="te"] h4,
   html[data-lang="te"] .font-editorial {
     font-family: var(--font-telugu);
+    line-height: 1.32;
   }
 }
 

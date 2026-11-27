@@ -33,7 +33,7 @@ export default function GalleryPreviewSection() {
 
           <Link
             to="/gallery"
-            className="inline-flex items-center gap-2 self-start lg:self-end px-5 py-2.5 rounded-full border border-[#102B50]/20 text-xs font-semibold text-[#102B50] hover:bg-[#102B50] hover:text-[#FAFAF7] transition-colors shrink-0"
+            className="inline-flex items-center gap-2 min-h-[44px] self-start lg:self-end px-5 py-2.5 rounded-full border border-[#102B50]/20 text-xs font-semibold text-[#102B50] hover:bg-[#102B50] hover:text-[#FAFAF7] transition-colors shrink-0"
           >
             <span>{pick(TRANSLATIONS.gallery.openFull)}</span>
             <ArrowRight className="w-3.5 h-3.5" />
@@ -93,7 +93,7 @@ export default function GalleryPreviewSection() {
               key={cat.id}
               type="button"
               onClick={() => setActiveCategory(cat.id)}
-              className={`px-4 py-2 rounded-full text-xs font-medium transition-colors cursor-pointer ${
+              className={`min-h-[44px] px-4 py-2 rounded-full text-xs font-medium transition-colors cursor-pointer ${
                 activeCategory === cat.id
                   ? 'bg-[#102B50] text-[#FAFAF7]'
                   : 'bg-[#FAFAF7] text-[#102B50]/75 border border-[#102B50]/12 hover:border-[#102B50]/35'
@@ -121,7 +121,7 @@ export default function GalleryPreviewSection() {
                   item.span === 'tall' ? 'aspect-[4/5]' : 'aspect-[4/3]'
                 }`}
               />
-              <div className="absolute inset-0 bg-[#102B50]/0 group-hover:bg-[#102B50]/65 transition-colors duration-300 flex flex-col justify-between p-5 opacity-0 group-hover:opacity-100">
+              <div className="absolute inset-0 bg-gradient-to-t from-[#102B50]/85 via-[#102B50]/15 to-transparent sm:bg-none sm:bg-[#102B50]/0 sm:group-hover:bg-[#102B50]/65 transition-colors duration-300 flex flex-col justify-between p-4 sm:p-5 opacity-100 sm:opacity-0 sm:group-hover:opacity-100">
                 <div className="flex justify-end">
                   <span className="w-9 h-9 rounded-full bg-[#E7B64A] text-[#102B50] flex items-center justify-center">
                     <Maximize2 className="w-4 h-4" />

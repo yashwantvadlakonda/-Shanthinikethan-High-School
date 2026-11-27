@@ -47,7 +47,7 @@ export default function Footer() {
             <p className="text-sm leading-relaxed text-[#FAFAF7]/78 max-w-md">
               {pick(TRANSLATIONS.footer.tagline)}
             </p>
-            <div className="pt-1 flex items-center gap-3">
+            <div className="pt-1 flex flex-wrap items-center gap-3">
               {['Facebook', 'Instagram', 'YouTube'].map((platform) => (
                 <button
                   key={platform}
@@ -55,7 +55,7 @@ export default function Footer() {
                   onClick={() => handleSocialPlaceholder(platform)}
                   aria-label={`${platform} placeholder`}
                   title={`${platform} (Placeholder)`}
-                  className="inline-flex items-center justify-center w-9 h-9 rounded-full border border-[#FAFAF7]/20 text-[#FAFAF7]/80 hover:border-[#E7B64A] hover:text-[#E7B64A] transition-colors cursor-pointer"
+                  className="inline-flex items-center justify-center w-11 h-11 rounded-full border border-[#FAFAF7]/20 text-[#FAFAF7]/80 hover:border-[#E7B64A] hover:text-[#E7B64A] transition-colors cursor-pointer"
                 >
                   {platform === 'Facebook' && <Share2 className="w-4 h-4" />}
                   {platform === 'Instagram' && <Globe className="w-4 h-4" />}

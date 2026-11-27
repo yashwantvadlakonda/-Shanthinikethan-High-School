@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #102B50;
+  --color-royal: #1D4E89;
+  --color-gold: #E7B64A;
+  --color-cream: #FAFAF7;
+  --color-pure: #FFFFFF;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-telugu: "Noto Sans Telugu", "Inter", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+    background-color: #FAFAF7;
+    color: #102B50;
+    font-family: var(--font-sans);
+  }
+
+  html[data-lang="te"] body {
+    font-family: var(--font-telugu);
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: var(--font-display);
+  }
+
+  html[data-lang="te"] h1,
+  html[data-lang="te"] h2,
+  html[data-lang="te"] h3,
+  html[data-lang="te"] .font-editorial {
+    font-family: var(--font-telugu);
+  }
+}
+
+/* Custom editorial utilities */
+.editorial-rule {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(16, 43, 80, 0.16), rgba(231, 182, 74, 0.65), rgba(16, 43, 80, 0.08));
+}
+
+.image-grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(16, 43, 80, 0.04) 0%, rgba(16, 43, 80, 0.25) 100%);
+}
+
+/* Swiper custom styling */
+.swiper-pagination-bullet {
+  background: #102B50;
+  opacity: 0.25;
+  transition: all 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+  background: #E7B64A !important;
+  opacity: 1 !important;
+  width: 24px !important;
+  border-radius: 999px !important;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
